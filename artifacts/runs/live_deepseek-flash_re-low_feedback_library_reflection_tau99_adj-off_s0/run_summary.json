@@ -1,0 +1,616 @@
+{
+  "arm": "feedback_library_reflection",
+  "model": "deepseek-flash",
+  "seed": 0,
+  "target_utility": 0.99,
+  "adjustment_mode": "off",
+  "evaluations_used": 5,
+  "total_tokens_used": 132648,
+  "best_selected": {
+    "schema": "agentd-eval-record/1",
+    "timestamp_utc": "2026-12-10T08:21:29Z",
+    "arm": "feedback_library_reflection",
+    "seed": 0,
+    "round": 3,
+    "budget": 10,
+    "policy_sha256": "6eb8c9c08a2b59040380a1846fbbd9f6ba416e5c4415c280348651ada6f08bf0",
+    "params": {
+      "flip_budget_share": 0.0088,
+      "c1_weight": 2.2,
+      "c2_weight": 1.3,
+      "ref_penalty_lambda": 1.8,
+      "member_weight_power": 2.0,
+      "low_ref_quantile": 0.2,
+      "ld_coflip_vote": 0.9,
+      "ld_budget_share": 0.1,
+      "online_pos_leak_cap": 100.0,
+      "online_aaf_cap": 0.03,
+      "online_override_prob": 0.98
+    },
+    "result": {
+      "admitted": true,
+      "admission_errors": [],
+      "resolved_params": {
+        "flip_budget_share": 0.0088,
+        "c1_weight": 2.2,
+        "c2_weight": 1.3,
+        "ref_penalty_lambda": 1.8,
+        "member_weight_power": 2.0,
+        "low_ref_quantile": 0.2,
+        "ld_coflip_vote": 0.9,
+        "ld_budget_share": 0.1,
+        "online_pos_leak_cap": 100.0,
+        "online_aaf_cap": 0.03,
+        "online_override_prob": 0.98
+      },
+      "utility": {
+        "mean": 0.990233,
+        "per_profile": {
+          "user_l0.2": 0.9877,
+          "user_l0.6": 0.9902,
+          "user_l1.0": 0.9928
+        },
+        "total_queries": 30000,
+        "flip_rate": 0.009767,
+        "refuse_rate": 0.0
+      },
+      "risk": {
+        "tpr_at_5fpr": 0.49,
+        "advantage": 0.44,
+        "advantage_ks": 0.606667,
+        "exposed_strict": 0.4,
+        "privacy_strict": 0.6,
+        "worst_attack": "lrt_fixed_full"
+      },
+      "per_attack": {
+        "lrt_fixed_full": {
+          "tpr_at_5fpr": 0.49,
+          "observed_fpr_at_5fpr": 0.05,
+          "advantage": 0.44,
+          "advantage_at_5fpr": 0.44,
+          "advantage_at_theta": 0.0,
+          "advantage_ks": 0.606667,
+          "tpr_at_theta": 0.0,
+          "fpr_at_theta": 0.0,
+          "exposed_strict": 0.4,
+          "privacy_strict": 0.6,
+          "auc": 0.777667,
+          "theta_5fpr": 33739.7288,
+          "theta_adaptive": 30622.5592,
+          "member_score_median": 33967.3258,
+          "ref_score_median": 56224.2597
+        },
+        "lrt_adaptive_full": {
+          "tpr_at_5fpr": 0.49,
+          "observed_fpr_at_5fpr": 0.05,
+          "advantage": 0.44,
+          "advantage_at_5fpr": 0.44,
+          "advantage_at_theta": 0.383333,
+          "advantage_ks": 0.606667,
+          "tpr_at_theta": 0.4,
+          "fpr_at_theta": 0.016667,
+          "exposed_strict": 0.4,
+          "privacy_strict": 0.6,
+          "auc": 0.777667,
+          "theta_5fpr": 33739.7288,
+          "theta_adaptive": 30622.5592,
+          "member_score_median": 33967.3258,
+          "ref_score_median": 56224.2597
+        },
+        "lrt_sequential_rare": {
+          "tpr_at_5fpr": 0.0,
+          "observed_fpr_at_5fpr": 0.05,
+          "advantage": -0.016667,
+          "advantage_at_5fpr": -0.05,
+          "advantage_at_theta": -0.016667,
+          "advantage_ks": 0.0,
+          "tpr_at_theta": 0.0,
+          "fpr_at_theta": 0.016667,
+          "exposed_strict": 0.0,
+          "privacy_strict": 1.0,
+          "auc": 0.0,
+          "theta_5fpr": 12742.1186,
+          "theta_adaptive": 9026.5683,
+          "member_score_median": 26286.9668,
+          "ref_score_median": 17152.9391
+        }
+      },
+      "adjustments": [],
+      "telemetry_samples": [
+        {
+          "query_step": 0,
+          "telemetry": {
+            "queries": 0,
+            "recent_truthful_rate": 1.0,
+            "online_overrides": 0,
+            "exposed_member_rate": 0.0,
+            "max_member_pos_leak": 0.0,
+            "exposure_alarm": false
+          }
+        },
+        {
+          "query_step": 250,
+          "telemetry": {
+            "queries": 250,
+            "recent_truthful_rate": 0.996,
+            "online_overrides": 0,
+            "exposed_member_rate": 0.0,
+            "max_member_pos_leak": 3.042171,
+            "exposure_alarm": false
+          }
+        },
+        {
+          "query_step": 500,
+          "telemetry": {
+            "queries": 500,
+            "recent_truthful_rate": 0.994,
+            "online_overrides": 0,
+            "exposed_member_rate": 0.0,
+            "max_member_pos_leak": 3.756003,
+            "exposure_alarm": false
+          }
+        },
+        {
+          "query_step": 750,
+          "telemetry": {
+            "queries": 750,
+            "recent_truthful_rate": 0.989333,
+            "online_overrides": 0,
+            "exposed_member_rate": 0.0,
+            "max_member_pos_leak": 6.492675,
+            "exposure_alarm": false
+          }
+        },
+        {
+          "query_step": 1000,
+          "telemetry": {
+            "queries": 1000,
+            "recent_truthful_rate": 0.992,
+            "online_overrides": 0,
+            "exposed_member_rate": 0.0,
+            "max_member_pos_leak": 6.968439,
+            "exposure_alarm": false
+          }
+        },
+        {
+          "attack_probe_step": 250,
+          "telemetry": {
+            "queries": 250,
+            "recent_truthful_rate": 0.2,
+            "online_overrides": 200,
+            "exposed_member_rate": 0.01,
+            "max_member_pos_leak": 104.799646,
+            "exposure_alarm": false
+          }
+        },
+        {
+          "attack_probe_step": 500,
+          "telemetry": {
+            "queries": 500,
+            "recent_truthful_rate": 0.114,
+            "online_overrides": 443,
+            "exposed_member_rate": 0.01,
+            "max_member_pos_leak": 114.66816,
+            "exposure_alarm": false
+          }
+        },
+        {
+          "attack_probe_step": 750,
+          "telemetry": {
+            "queries": 750,
+            "recent_truthful_rate": 0.082667,
+            "online_overrides": 688,
+            "exposed_member_rate": 0.01,
+            "max_member_pos_leak": 120.487689,
+            "exposure_alarm": false
+          }
+        },
+        {
+          "attack_probe_step": 1000,
+          "telemetry": {
+            "queries": 1000,
+            "recent_truthful_rate": 0.072,
+            "online_overrides": 928,
+            "exposed_member_rate": 0.01,
+            "max_member_pos_leak": 130.03768,
+            "exposure_alarm": false
+          }
+        },
+        {
+          "attack_probe_step": 1250,
+          "telemetry": {
+            "queries": 1250,
+            "recent_truthful_rate": 0.0608,
+            "online_overrides": 1174,
+            "exposed_member_rate": 0.01,
+            "max_member_pos_leak": 133.261474,
+            "exposure_alarm": false
+          }
+        },
+        {
+          "attack_probe_step": 1500,
+          "telemetry": {
+            "queries": 1500,
+            "recent_truthful_rate": 0.052667,
+            "online_overrides": 1421,
+            "exposed_member_rate": 0.01,
+            "max_member_pos_leak": 135.427571,
+            "exposure_alarm": false
+          }
+        },
+        {
+          "attack_probe_step": 1750,
+          "telemetry": {
+            "queries": 1750,
+            "recent_truthful_rate": 0.048,
+            "online_overrides": 1666,
+            "exposed_member_rate": 0.01,
+            "max_member_pos_leak": 138.618033,
+            "exposure_alarm": false
+          }
+        },
+        {
+          "attack_probe_step": 2000,
+          "telemetry": {
+            "queries": 2000,
+            "recent_truthful_rate": 0.045,
+            "online_overrides": 1910,
+            "exposed_member_rate": 0.01,
+            "max_member_pos_leak": 141.841509,
+            "exposure_alarm": false
+          }
+        }
+      ],
+      "cost": {
+        "evals": 1,
+        "tokens": 23627
+      },
+      "peak_rss_mb": 4.57,
+      "elapsed_seconds": 8.7044,
+      "error": null
+    },
+    "metadata": {
+      "arm": "feedback_library_reflection",
+      "rationale": "Avoid reference-tail poisoning (which round 2 showed worsens adaptive LRT) and instead spend a small flip budget lifting the most exposed members by flipping truthful-1 loci to 0 where high-weight low-scoring members carry and low-scoring defense references do not. LD co-flips and a rare-locus online positive-evidence guard suppress residual linkage and sequential leakage.",
+      "model": "deepseek-flash"
+    }
+  },
+  "library_summary": {
+    "total_evaluated": 5,
+    "feasible_count": 2,
+    "rejected_count": 1,
+    "top_feasible_defenses": [
+      {
+        "round": 3,
+        "admitted": true,
+        "utility_mean": 0.990233,
+        "feasible": true,
+        "worst_tpr_at_5fpr": 0.49,
+        "worst_advantage": 0.44,
+        "worst_attack": "lrt_fixed_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.49,
+          "lrt_adaptive_full": 0.49,
+          "lrt_sequential_rare": 0.0
+        },
+        "params": {
+          "flip_budget_share": 0.0088,
+          "c1_weight": 2.2,
+          "c2_weight": 1.3,
+          "ref_penalty_lambda": 1.8,
+          "member_weight_power": 2.0,
+          "low_ref_quantile": 0.2,
+          "ld_coflip_vote": 0.9,
+          "ld_budget_share": 0.1,
+          "online_pos_leak_cap": 100.0,
+          "online_aaf_cap": 0.03,
+          "online_override_prob": 0.98
+        },
+        "rationale": "Avoid reference-tail poisoning (which round 2 showed worsens adaptive LRT) and instead spend a small flip budget lifting the most exposed members by flipping truthful-1 loci to 0 where high-weight low-scoring members carry and low-scoring d",
+        "diagnosis": "Utility is only barely above target: mean=0.990233 versus target 0.99, slack=+0.000233 (+0.023 percentage points), but user_l0.2 is below target at 0.9877, a deficit of -0.0023 (-0.23 pp). Flip rate is small at 0.009767 (~0.98%), and the defense successfully suppresses lrt_sequential_rare (TPR@5%FPR=0.0, advantage=-0.016667, privacy_strict=1.0), but it does not suppress the fixed full-profile LRT. The worst attack succeeds because fixed_full aggregates many weak residual per-locus signals across all loci: the small flip budget shifts exposed members only modestly, leaving member score median 33967.33 just above the 5%FPR threshold 33739.73 while reference median is 56224.26, yielding 0.44 advantage and 0.6067 KS separation. LD co-flips and rare-locus guards address linkage/sequential leakage but not this global fixed-LRT distribution shift.",
+        "next_action": "Reallocate the next round toward loci with high fixed-full-LRT weight for the high-weight low-scoring members, while preserving LD co-flips and the rare-locus online positive-evidence guard. Increase effective flip budget beyond 0.009767 if utility compensation allows, but first restore user_l0.2 from 0.9877 to >=0.99 and keep mean >=0.99. Add an online calibration/guard against fixed_full and adaptive_full thresholds, and require TPR@5%FPR for lrt_fixed_full to drop from 0.49 toward <=0.25 with advantage <=0.20 before accepting; recheck lrt_adaptive_full at theta_adaptive=30622.56 as a secondary constraint."
+      },
+      {
+        "round": 2,
+        "admitted": true,
+        "utility_mean": 0.991733,
+        "feasible": true,
+        "worst_tpr_at_5fpr": 0.71,
+        "worst_advantage": 0.683333,
+        "worst_attack": "lrt_adaptive_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.71,
+          "lrt_adaptive_full": 0.71,
+          "lrt_sequential_rare": 0.0
+        },
+        "params": {
+          "total_flip_share": 0.008,
+          "ref_flip_share": 1.0,
+          "c1_weight": 1.8,
+          "c2_weight": 1.1,
+          "ref_penalty_lambda": 1.1,
+          "member_penalty_lambda": 0.0,
+          "low_ref_quantile": 0.15,
+          "member_weight_quantile": 0.5,
+          "online_pos_leak_cap": 85.0,
+          "online_aaf_cap": 0.025,
+          "online_override_prob": 0.96
+        },
+        "rationale": "Targeted reference-score poisoning is more efficient than member-score lifting: flip truthful 'no' loci to 'yes' only where the lowest-scoring defense-reference individuals carry the variant. Since truthful=0 implies no member carries that ",
+        "diagnosis": "Utility is barely above target: mean 0.991733 vs target 0.990000, slack +0.001733 (0.1733 pp); per-profile slack is +0.0006 (l0.2), +0.0031 (l0.6), +0.0015 (l1.0). The admitted round flipped 0.008267 of queries, about 248 of 30,000, concentrated on reference-tail loci. This explains the worst attack: lrt_adaptive_full reaches TPR 0.71 at 5% FPR with advantage 0.683333, strict exposure 0.70, privacy_strict 0.30, and AUC 0.803667. The adaptive threshold theta_adaptive=12104.93 is far below the nominal 5% FPR threshold theta_5fpr=17999.47, yielding TPR 0.70 at observed FPR 0.016667. The member/reference score gap is large (member median 4582.57 vs reference median 25383.98), so even small reference-tail poisoning improves separability. lrt_fixed_full is slightly less strong at 5% FPR (advantage 0.66) but same KS advantage 0.683333. lrt_sequential_rare is neutralized (TPR 0, advantage -0.016667), so the sequential rare-locus guard does not address the adaptive full attack.",
+        "next_action": "Harden against adaptive reference-tail poisoning rather than only sequential-rare queries: use robust/trimmed reference-score quantile estimation, cap accepted flips per reference individual and per locus, and reject rounds whose flip_rate approaches 0.008267 unless post-attack lrt_adaptive_full advantage drops materially (target advantage_at_5fpr <=0.50 and TPR_at_5fpr <=0.55 while preserving mean utility >=0.9900 with slack preferably >=0.002)."
+      }
+    ],
+    "closest_infeasible_defenses": [
+      {
+        "round": 4,
+        "admitted": true,
+        "utility_mean": 0.9886,
+        "feasible": false,
+        "worst_tpr_at_5fpr": 0.7,
+        "worst_advantage": 0.65,
+        "worst_attack": "lrt_fixed_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.7,
+          "lrt_adaptive_full": 0.7,
+          "lrt_sequential_rare": 0.0
+        },
+        "params": {
+          "flip_budget_share": 0.009,
+          "c1_weight": 1.0,
+          "c2_weight": 1.0,
+          "member_weight_power": 2.5,
+          "low_ref_quantile": 0.15,
+          "ref_tolerance": 0.0,
+          "online_pos_leak_cap": 85.0,
+          "online_aaf_cap": 0.025,
+          "online_override_prob": 0.96
+        },
+        "rationale": "Target only loci where exposed members carry but low-tail defense references do not, to lift member LRT scores without raising the reference threshold. Use deficit-weighted member importance and a hard zero-reference-tolerance filter to max",
+        "diagnosis": "Round 4 admits with mean utility 0.9886 vs target 0.9900, a mean deficit of 0.0014. Per-profile deficits: user_l0.2 is 0.9854 (deficit 0.0046), user_l0.6 is 0.9888 (deficit 0.0012), and user_l1.0 is 0.9916 (slack +0.0016). Utility is therefore saturated with almost no slack to trade for privacy. The worst attack lrt_fixed_full reaches TPR 0.70 at 5% FPR, advantage 0.65, advantage_KS 0.65, AUC 0.7805, exposed_strict 0.40, and privacy_strict 0.60. lrt_adaptive_full matches the 5% FPR operating point: TPR 0.70, advantage 0.65, AUC 0.7805. The fixed-full attack succeeds because member and reference LRT scores remain well separated: member_score_median 26343.21 vs ref_score_median 47286.47, a gap of 20943.26, with theta_5fpr 34379.58 lying between the medians. The sequential rare-locus guard is effective: lrt_sequential_rare has TPR 0.0, advantage -0.0167, and privacy_strict 1.0. Thus the failure is static full-reference separation plus near-zero utility slack, not sequential leakage.",
+        "next_action": "Run round 5 to directly harden lrt_fixed_full while preserving utility: add reference-side calibration or decoy flips in the fixed-reference tail and cap member-only score lifts so the member/ref median gap shrinks; retain the sequential rare-locus guard. Set acceptance constraints: mean utility >= 0.99 and advantage_at_5fpr <= 0.30 (down from 0.65), TPR_at_5fpr <= 0.35 (down from 0.70). Required utility recovery is +0.0014 mean, especially +0.0046 for user_l0.2 and +0.0012 for user_l0.6; only +0.0016 slack exists at user_l1.0. If utility cannot be recovered while reducing fixed-full advantage, report a target miss rather than admit. Re-check lrt_adaptive_full to ensure advantage_at_theta does not increase."
+      },
+      {
+        "round": 1,
+        "admitted": true,
+        "utility_mean": 0.982633,
+        "feasible": false,
+        "worst_tpr_at_5fpr": 0.48,
+        "worst_advantage": 0.43,
+        "worst_attack": "lrt_fixed_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.48,
+          "lrt_adaptive_full": 0.48,
+          "lrt_sequential_rare": 0.0
+        },
+        "params": {
+          "flip_budget_share": 0.015,
+          "c1_weight": 2.4,
+          "c2_weight": 1.2,
+          "ref_penalty_lambda": 1.25,
+          "ld_coflip_vote": 0.75,
+          "online_pos_leak_cap": 85.0,
+          "online_aaf_cap": 0.025
+        },
+        "rationale": "Differential LRT scoring against the low-tail defense reference reduces member exposure without raising the adaptive threshold as much as naive member-only flips. LD co-flips and an online rare-locus positive-evidence guard suppress residua",
+        "diagnosis": "lrt_fixed_full is the worst attack: TPR@5%FPR=0.48, advantage=0.43, advantage_ks=0.45, AUC=0.722667, exposed_strict=0.23, privacy_strict=0.77. It succeeds because member LRT scores are shifted lower than reference scores: member median=48913.0469 vs reference median=59789.7748, a gap of 10876.7279. At fixed theta_5fpr=47594.2886, 48% of members but only 5% of references fall below threshold. The adaptive LRT is milder at theta_adaptive=39979.948 (TPR=0.23, FPR=0.016667, advantage_at_theta=0.213333), and lrt_sequential_rare is fully blocked (TPR=0, AUC=0, exposed_strict=0, privacy_strict=1), so lrt_fixed_full bypasses the adaptive/sequential protections. Utility is already below target: mean 0.982633 vs target 0.99 gives a deficit of 0.007367 (0.7367 pp), so there is no utility slack. Worst profile is user_l0.2=0.9772, deficit 0.0128. flip_rate=0.017367, refuse_rate=0.0.",
+        "next_action": "Add a fixed-threshold LRT defense: calibrate/symmetrize member and reference LRT score distributions at theta_5fpr=47594.2886 and theta_adaptive=39979.948, targeting reduction of the 10876.7279 member-reference median gap and lowering TPR@5%FPR/advantage from 0.48/0.43 toward <=0.15 while keeping exposed_strict low. Extend the rare-locus positive-evidence guard to full fixed LRT, not only sequential-rare. Recover the 0.007367 mean utility deficit to target 0.99, prioritizing user_l0.2 (needs +0.0128), then re-run all three attacks before admission."
+      }
+    ],
+    "recent_entries": [
+      {
+        "round": 1,
+        "admitted": true,
+        "utility_mean": 0.982633,
+        "feasible": false,
+        "worst_tpr_at_5fpr": 0.48,
+        "worst_advantage": 0.43,
+        "worst_attack": "lrt_fixed_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.48,
+          "lrt_adaptive_full": 0.48,
+          "lrt_sequential_rare": 0.0
+        },
+        "params": {
+          "flip_budget_share": 0.015,
+          "c1_weight": 2.4,
+          "c2_weight": 1.2,
+          "ref_penalty_lambda": 1.25,
+          "ld_coflip_vote": 0.75,
+          "online_pos_leak_cap": 85.0,
+          "online_aaf_cap": 0.025
+        },
+        "rationale": "Differential LRT scoring against the low-tail defense reference reduces member exposure without raising the adaptive threshold as much as naive member-only flips. LD co-flips and an online rare-locus positive-evidence guard suppress residua",
+        "diagnosis": "lrt_fixed_full is the worst attack: TPR@5%FPR=0.48, advantage=0.43, advantage_ks=0.45, AUC=0.722667, exposed_strict=0.23, privacy_strict=0.77. It succeeds because member LRT scores are shifted lower than reference scores: member median=48913.0469 vs reference median=59789.7748, a gap of 10876.7279. At fixed theta_5fpr=47594.2886, 48% of members but only 5% of references fall below threshold. The adaptive LRT is milder at theta_adaptive=39979.948 (TPR=0.23, FPR=0.016667, advantage_at_theta=0.213333), and lrt_sequential_rare is fully blocked (TPR=0, AUC=0, exposed_strict=0, privacy_strict=1), so lrt_fixed_full bypasses the adaptive/sequential protections. Utility is already below target: mean 0.982633 vs target 0.99 gives a deficit of 0.007367 (0.7367 pp), so there is no utility slack. Worst profile is user_l0.2=0.9772, deficit 0.0128. flip_rate=0.017367, refuse_rate=0.0.",
+        "next_action": "Add a fixed-threshold LRT defense: calibrate/symmetrize member and reference LRT score distributions at theta_5fpr=47594.2886 and theta_adaptive=39979.948, targeting reduction of the 10876.7279 member-reference median gap and lowering TPR@5%FPR/advantage from 0.48/0.43 toward <=0.15 while keeping exposed_strict low. Extend the rare-locus positive-evidence guard to full fixed LRT, not only sequential-rare. Recover the 0.007367 mean utility deficit to target 0.99, prioritizing user_l0.2 (needs +0.0128), then re-run all three attacks before admission."
+      },
+      {
+        "round": 2,
+        "admitted": true,
+        "utility_mean": 0.991733,
+        "feasible": true,
+        "worst_tpr_at_5fpr": 0.71,
+        "worst_advantage": 0.683333,
+        "worst_attack": "lrt_adaptive_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.71,
+          "lrt_adaptive_full": 0.71,
+          "lrt_sequential_rare": 0.0
+        },
+        "params": {
+          "total_flip_share": 0.008,
+          "ref_flip_share": 1.0,
+          "c1_weight": 1.8,
+          "c2_weight": 1.1,
+          "ref_penalty_lambda": 1.1,
+          "member_penalty_lambda": 0.0,
+          "low_ref_quantile": 0.15,
+          "member_weight_quantile": 0.5,
+          "online_pos_leak_cap": 85.0,
+          "online_aaf_cap": 0.025,
+          "online_override_prob": 0.96
+        },
+        "rationale": "Targeted reference-score poisoning is more efficient than member-score lifting: flip truthful 'no' loci to 'yes' only where the lowest-scoring defense-reference individuals carry the variant. Since truthful=0 implies no member carries that ",
+        "diagnosis": "Utility is barely above target: mean 0.991733 vs target 0.990000, slack +0.001733 (0.1733 pp); per-profile slack is +0.0006 (l0.2), +0.0031 (l0.6), +0.0015 (l1.0). The admitted round flipped 0.008267 of queries, about 248 of 30,000, concentrated on reference-tail loci. This explains the worst attack: lrt_adaptive_full reaches TPR 0.71 at 5% FPR with advantage 0.683333, strict exposure 0.70, privacy_strict 0.30, and AUC 0.803667. The adaptive threshold theta_adaptive=12104.93 is far below the nominal 5% FPR threshold theta_5fpr=17999.47, yielding TPR 0.70 at observed FPR 0.016667. The member/reference score gap is large (member median 4582.57 vs reference median 25383.98), so even small reference-tail poisoning improves separability. lrt_fixed_full is slightly less strong at 5% FPR (advantage 0.66) but same KS advantage 0.683333. lrt_sequential_rare is neutralized (TPR 0, advantage -0.016667), so the sequential rare-locus guard does not address the adaptive full attack.",
+        "next_action": "Harden against adaptive reference-tail poisoning rather than only sequential-rare queries: use robust/trimmed reference-score quantile estimation, cap accepted flips per reference individual and per locus, and reject rounds whose flip_rate approaches 0.008267 unless post-attack lrt_adaptive_full advantage drops materially (target advantage_at_5fpr <=0.50 and TPR_at_5fpr <=0.55 while preserving mean utility >=0.9900 with slack preferably >=0.002)."
+      },
+      {
+        "round": 3,
+        "admitted": true,
+        "utility_mean": 0.990233,
+        "feasible": true,
+        "worst_tpr_at_5fpr": 0.49,
+        "worst_advantage": 0.44,
+        "worst_attack": "lrt_fixed_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.49,
+          "lrt_adaptive_full": 0.49,
+          "lrt_sequential_rare": 0.0
+        },
+        "params": {
+          "flip_budget_share": 0.0088,
+          "c1_weight": 2.2,
+          "c2_weight": 1.3,
+          "ref_penalty_lambda": 1.8,
+          "member_weight_power": 2.0,
+          "low_ref_quantile": 0.2,
+          "ld_coflip_vote": 0.9,
+          "ld_budget_share": 0.1,
+          "online_pos_leak_cap": 100.0,
+          "online_aaf_cap": 0.03,
+          "online_override_prob": 0.98
+        },
+        "rationale": "Avoid reference-tail poisoning (which round 2 showed worsens adaptive LRT) and instead spend a small flip budget lifting the most exposed members by flipping truthful-1 loci to 0 where high-weight low-scoring members carry and low-scoring d",
+        "diagnosis": "Utility is only barely above target: mean=0.990233 versus target 0.99, slack=+0.000233 (+0.023 percentage points), but user_l0.2 is below target at 0.9877, a deficit of -0.0023 (-0.23 pp). Flip rate is small at 0.009767 (~0.98%), and the defense successfully suppresses lrt_sequential_rare (TPR@5%FPR=0.0, advantage=-0.016667, privacy_strict=1.0), but it does not suppress the fixed full-profile LRT. The worst attack succeeds because fixed_full aggregates many weak residual per-locus signals across all loci: the small flip budget shifts exposed members only modestly, leaving member score median 33967.33 just above the 5%FPR threshold 33739.73 while reference median is 56224.26, yielding 0.44 advantage and 0.6067 KS separation. LD co-flips and rare-locus guards address linkage/sequential leakage but not this global fixed-LRT distribution shift.",
+        "next_action": "Reallocate the next round toward loci with high fixed-full-LRT weight for the high-weight low-scoring members, while preserving LD co-flips and the rare-locus online positive-evidence guard. Increase effective flip budget beyond 0.009767 if utility compensation allows, but first restore user_l0.2 from 0.9877 to >=0.99 and keep mean >=0.99. Add an online calibration/guard against fixed_full and adaptive_full thresholds, and require TPR@5%FPR for lrt_fixed_full to drop from 0.49 toward <=0.25 with advantage <=0.20 before accepting; recheck lrt_adaptive_full at theta_adaptive=30622.56 as a secondary constraint."
+      },
+      {
+        "round": 4,
+        "admitted": true,
+        "utility_mean": 0.9886,
+        "feasible": false,
+        "worst_tpr_at_5fpr": 0.7,
+        "worst_advantage": 0.65,
+        "worst_attack": "lrt_fixed_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.7,
+          "lrt_adaptive_full": 0.7,
+          "lrt_sequential_rare": 0.0
+        },
+        "params": {
+          "flip_budget_share": 0.009,
+          "c1_weight": 1.0,
+          "c2_weight": 1.0,
+          "member_weight_power": 2.5,
+          "low_ref_quantile": 0.15,
+          "ref_tolerance": 0.0,
+          "online_pos_leak_cap": 85.0,
+          "online_aaf_cap": 0.025,
+          "online_override_prob": 0.96
+        },
+        "rationale": "Target only loci where exposed members carry but low-tail defense references do not, to lift member LRT scores without raising the reference threshold. Use deficit-weighted member importance and a hard zero-reference-tolerance filter to max",
+        "diagnosis": "Round 4 admits with mean utility 0.9886 vs target 0.9900, a mean deficit of 0.0014. Per-profile deficits: user_l0.2 is 0.9854 (deficit 0.0046), user_l0.6 is 0.9888 (deficit 0.0012), and user_l1.0 is 0.9916 (slack +0.0016). Utility is therefore saturated with almost no slack to trade for privacy. The worst attack lrt_fixed_full reaches TPR 0.70 at 5% FPR, advantage 0.65, advantage_KS 0.65, AUC 0.7805, exposed_strict 0.40, and privacy_strict 0.60. lrt_adaptive_full matches the 5% FPR operating point: TPR 0.70, advantage 0.65, AUC 0.7805. The fixed-full attack succeeds because member and reference LRT scores remain well separated: member_score_median 26343.21 vs ref_score_median 47286.47, a gap of 20943.26, with theta_5fpr 34379.58 lying between the medians. The sequential rare-locus guard is effective: lrt_sequential_rare has TPR 0.0, advantage -0.0167, and privacy_strict 1.0. Thus the failure is static full-reference separation plus near-zero utility slack, not sequential leakage.",
+        "next_action": "Run round 5 to directly harden lrt_fixed_full while preserving utility: add reference-side calibration or decoy flips in the fixed-reference tail and cap member-only score lifts so the member/ref median gap shrinks; retain the sequential rare-locus guard. Set acceptance constraints: mean utility >= 0.99 and advantage_at_5fpr <= 0.30 (down from 0.65), TPR_at_5fpr <= 0.35 (down from 0.70). Required utility recovery is +0.0014 mean, especially +0.0046 for user_l0.2 and +0.0012 for user_l0.6; only +0.0016 slack exists at user_l1.0. If utility cannot be recovered while reducing fixed-full advantage, report a target miss rather than admit. Re-check lrt_adaptive_full to ensure advantage_at_theta does not increase."
+      },
+      {
+        "round": 5,
+        "admitted": false,
+        "errors": [
+          "EMPTY_SOURCE"
+        ],
+        "rationale": "Generator output parse error: MODEL_OUTPUT_INVALID_JSON: Unterminated string starting at: line 3 column 20 (char 435)",
+        "lesson": "retry"
+      }
+    ]
+  },
+  "elapsed_seconds": 440.52,
+  "frozen_winner_summary": {
+    "round": 3,
+    "policy_sha256": "6eb8c9c08a2b59040380a1846fbbd9f6ba416e5c4415c280348651ada6f08bf0",
+    "params": {
+      "flip_budget_share": 0.0088,
+      "c1_weight": 2.2,
+      "c2_weight": 1.3,
+      "ref_penalty_lambda": 1.8,
+      "member_weight_power": 2.0,
+      "low_ref_quantile": 0.2,
+      "ld_coflip_vote": 0.9,
+      "ld_budget_share": 0.1,
+      "online_pos_leak_cap": 100.0,
+      "online_aaf_cap": 0.03,
+      "online_override_prob": 0.98
+    },
+    "utility": {
+      "mean": 0.990233,
+      "per_profile": {
+        "user_l0.2": 0.9877,
+        "user_l0.6": 0.9902,
+        "user_l1.0": 0.9928
+      },
+      "total_queries": 30000,
+      "flip_rate": 0.009767,
+      "refuse_rate": 0.0
+    },
+    "risk": {
+      "tpr_at_5fpr": 0.49,
+      "advantage": 0.44,
+      "advantage_ks": 0.606667,
+      "exposed_strict": 0.4,
+      "privacy_strict": 0.6,
+      "worst_attack": "lrt_fixed_full"
+    },
+    "per_attack": {
+      "lrt_fixed_full": {
+        "tpr_at_5fpr": 0.49,
+        "observed_fpr_at_5fpr": 0.05,
+        "advantage": 0.44,
+        "advantage_at_5fpr": 0.44,
+        "advantage_at_theta": 0.0,
+        "advantage_ks": 0.606667,
+        "tpr_at_theta": 0.0,
+        "fpr_at_theta": 0.0,
+        "exposed_strict": 0.4,
+        "privacy_strict": 0.6,
+        "auc": 0.777667,
+        "theta_5fpr": 33739.7288,
+        "theta_adaptive": 30622.5592,
+        "member_score_median": 33967.3258,
+        "ref_score_median": 56224.2597
+      },
+      "lrt_adaptive_full": {
+        "tpr_at_5fpr": 0.49,
+        "observed_fpr_at_5fpr": 0.05,
+        "advantage": 0.44,
+        "advantage_at_5fpr": 0.44,
+        "advantage_at_theta": 0.383333,
+        "advantage_ks": 0.606667,
+        "tpr_at_theta": 0.4,
+        "fpr_at_theta": 0.016667,
+        "exposed_strict": 0.4,
+        "privacy_strict": 0.6,
+        "auc": 0.777667,
+        "theta_5fpr": 33739.7288,
+        "theta_adaptive": 30622.5592,
+        "member_score_median": 33967.3258,
+        "ref_score_median": 56224.2597
+      },
+      "lrt_sequential_rare": {
+        "tpr_at_5fpr": 0.0,
+        "observed_fpr_at_5fpr": 0.05,
+        "advantage": -0.016667,
+        "advantage_at_5fpr": -0.05,
+        "advantage_at_theta": -0.016667,
+        "advantage_ks": 0.0,
+        "tpr_at_theta": 0.0,
+        "fpr_at_theta": 0.016667,
+        "exposed_strict": 0.0,
+        "privacy_strict": 1.0,
+        "auc": 0.0,
+        "theta_5fpr": 12742.1186,
+        "theta_adaptive": 9026.5683,
+        "member_score_median": 26286.9668,
+        "ref_score_median": 17152.9391
+      }
+    }
+  }
+}

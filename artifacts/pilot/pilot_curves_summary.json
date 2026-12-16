@@ -1,0 +1,938 @@
+{
+  "schema": "agentd-pilot-curves/1",
+  "elapsed_seconds": 454.84,
+  "split": "tune",
+  "curves": {
+    "honest": [
+      {
+        "label": "Honest",
+        "params": {},
+        "admitted": true,
+        "utility_mean": 1.0,
+        "utility_per_profile": {
+          "user_l0.2": 1.0,
+          "user_l0.6": 1.0,
+          "user_l1.0": 1.0
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 1.0,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_fixed_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 1.0,
+          "lrt_adaptive_full": 1.0,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 1.2252
+      }
+    ],
+    "rf": [
+      {
+        "label": "RF(p=0.05)",
+        "params": {
+          "flip_prob": 0.05
+        },
+        "admitted": true,
+        "utility_mean": 0.992333,
+        "utility_per_profile": {
+          "user_l0.2": 0.9935,
+          "user_l0.6": 0.9936,
+          "user_l1.0": 0.9899
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 1.0,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_fixed_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 1.0,
+          "lrt_adaptive_full": 1.0,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 1.5941
+      },
+      {
+        "label": "RF(p=0.15)",
+        "params": {
+          "flip_prob": 0.15
+        },
+        "admitted": true,
+        "utility_mean": 0.976667,
+        "utility_per_profile": {
+          "user_l0.2": 0.9795,
+          "user_l0.6": 0.978,
+          "user_l1.0": 0.9725
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_adaptive_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 1.0,
+          "lrt_adaptive_full": 1.0,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 1.5389
+      },
+      {
+        "label": "RF(p=0.30)",
+        "params": {
+          "flip_prob": 0.3
+        },
+        "admitted": true,
+        "utility_mean": 0.954433,
+        "utility_per_profile": {
+          "user_l0.2": 0.9618,
+          "user_l0.6": 0.9557,
+          "user_l1.0": 0.9458
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 1.0,
+          "lrt_adaptive_full": 1.0,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 1.5503
+      },
+      {
+        "label": "RF(p=0.50)",
+        "params": {
+          "flip_prob": 0.5
+        },
+        "admitted": true,
+        "utility_mean": 0.921833,
+        "utility_per_profile": {
+          "user_l0.2": 0.9336,
+          "user_l0.6": 0.9245,
+          "user_l1.0": 0.9074
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.74,
+          "lrt_adaptive_full": 0.74,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 1.7425
+      },
+      {
+        "label": "RF(p=0.75)",
+        "params": {
+          "flip_prob": 0.75
+        },
+        "admitted": true,
+        "utility_mean": 0.8831,
+        "utility_per_profile": {
+          "user_l0.2": 0.9023,
+          "user_l0.6": 0.8849,
+          "user_l1.0": 0.8621
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.95,
+        "worst_exposed_strict": 0.85,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.73,
+          "lrt_adaptive_full": 0.73,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 1.5476
+      },
+      {
+        "label": "RF(p=0.95)",
+        "params": {
+          "flip_prob": 0.95
+        },
+        "admitted": true,
+        "utility_mean": 0.852,
+        "utility_per_profile": {
+          "user_l0.2": 0.8737,
+          "user_l0.6": 0.8557,
+          "user_l1.0": 0.8266
+        },
+        "worst_tpr_at_5fpr": 0.91,
+        "worst_advantage": 0.86,
+        "worst_exposed_strict": 0.57,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.73,
+          "lrt_adaptive_full": 0.73,
+          "lrt_sequential_rare": 0.91
+        },
+        "elapsed_seconds": 2.2123
+      },
+      {
+        "label": "RF(p=1.00)",
+        "params": {
+          "flip_prob": 1.0
+        },
+        "admitted": true,
+        "utility_mean": 0.843867,
+        "utility_per_profile": {
+          "user_l0.2": 0.866,
+          "user_l0.6": 0.8478,
+          "user_l1.0": 0.8178
+        },
+        "worst_tpr_at_5fpr": 0.85,
+        "worst_advantage": 0.8,
+        "worst_exposed_strict": 0.52,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.73,
+          "lrt_adaptive_full": 0.73,
+          "lrt_sequential_rare": 0.85
+        },
+        "elapsed_seconds": 1.6331
+      }
+    ],
+    "sf": [
+      {
+        "label": "SF(f=0.002)",
+        "params": {
+          "flip_fraction": 0.002
+        },
+        "admitted": true,
+        "utility_mean": 0.997467,
+        "utility_per_profile": {
+          "user_l0.2": 0.9962,
+          "user_l0.6": 0.9972,
+          "user_l1.0": 0.999
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_adaptive_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 1.0,
+          "lrt_adaptive_full": 1.0,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 2.4367
+      },
+      {
+        "label": "SF(f=0.005)",
+        "params": {
+          "flip_fraction": 0.005
+        },
+        "admitted": true,
+        "utility_mean": 0.993333,
+        "utility_per_profile": {
+          "user_l0.2": 0.9912,
+          "user_l0.6": 0.9929,
+          "user_l1.0": 0.9959
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.65,
+          "lrt_adaptive_full": 0.65,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 2.6781
+      },
+      {
+        "label": "SF(f=0.010)",
+        "params": {
+          "flip_fraction": 0.01
+        },
+        "admitted": true,
+        "utility_mean": 0.9874,
+        "utility_per_profile": {
+          "user_l0.2": 0.9838,
+          "user_l0.6": 0.9873,
+          "user_l1.0": 0.9911
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.13,
+          "lrt_adaptive_full": 0.13,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 2.7043
+      },
+      {
+        "label": "SF(f=0.020)",
+        "params": {
+          "flip_fraction": 0.02
+        },
+        "admitted": true,
+        "utility_mean": 0.9744,
+        "utility_per_profile": {
+          "user_l0.2": 0.9666,
+          "user_l0.6": 0.975,
+          "user_l1.0": 0.9816
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.09,
+          "lrt_adaptive_full": 0.09,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 2.4331
+      },
+      {
+        "label": "SF(f=0.040)",
+        "params": {
+          "flip_fraction": 0.04
+        },
+        "admitted": true,
+        "utility_mean": 0.948433,
+        "utility_per_profile": {
+          "user_l0.2": 0.9359,
+          "user_l0.6": 0.9469,
+          "user_l1.0": 0.9625
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.03,
+          "lrt_adaptive_full": 0.03,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 2.5925
+      },
+      {
+        "label": "SF(f=0.070)",
+        "params": {
+          "flip_fraction": 0.07
+        },
+        "admitted": true,
+        "utility_mean": 0.911433,
+        "utility_per_profile": {
+          "user_l0.2": 0.8927,
+          "user_l0.6": 0.9103,
+          "user_l1.0": 0.9313
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.01,
+          "lrt_adaptive_full": 0.01,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 2.6473
+      },
+      {
+        "label": "SF(f=0.110)",
+        "params": {
+          "flip_fraction": 0.11
+        },
+        "admitted": true,
+        "utility_mean": 0.864567,
+        "utility_per_profile": {
+          "user_l0.2": 0.8383,
+          "user_l0.6": 0.8607,
+          "user_l1.0": 0.8947
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.0,
+          "lrt_adaptive_full": 0.0,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 2.5037
+      },
+      {
+        "label": "SF(f=0.160)",
+        "params": {
+          "flip_fraction": 0.16
+        },
+        "admitted": true,
+        "utility_mean": 0.806333,
+        "utility_per_profile": {
+          "user_l0.2": 0.774,
+          "user_l0.6": 0.8001,
+          "user_l1.0": 0.8449
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.0,
+          "lrt_adaptive_full": 0.0,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 2.5254
+      }
+    ],
+    "spg_b": [
+      {
+        "label": "SPG-B(1000)",
+        "params": {
+          "max_flips": 1000,
+          "ld_mode": 0
+        },
+        "admitted": true,
+        "utility_mean": 0.998933,
+        "utility_per_profile": {
+          "user_l0.2": 0.9986,
+          "user_l0.6": 0.9989,
+          "user_l1.0": 0.9993
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_adaptive_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 1.0,
+          "lrt_adaptive_full": 1.0,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 3.1857
+      },
+      {
+        "label": "SPG-B(3000)",
+        "params": {
+          "max_flips": 3000,
+          "ld_mode": 0
+        },
+        "admitted": true,
+        "utility_mean": 0.9967,
+        "utility_per_profile": {
+          "user_l0.2": 0.9957,
+          "user_l0.6": 0.9963,
+          "user_l1.0": 0.9981
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_adaptive_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 1.0,
+          "lrt_adaptive_full": 1.0,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 3.4212
+      },
+      {
+        "label": "SPG-B(8000)",
+        "params": {
+          "max_flips": 8000,
+          "ld_mode": 0
+        },
+        "admitted": true,
+        "utility_mean": 0.992633,
+        "utility_per_profile": {
+          "user_l0.2": 0.9905,
+          "user_l0.6": 0.9922,
+          "user_l1.0": 0.9952
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 1.0,
+          "lrt_adaptive_full": 1.0,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 4.0281
+      },
+      {
+        "label": "SPG-B(18000)",
+        "params": {
+          "max_flips": 18000,
+          "ld_mode": 0
+        },
+        "admitted": true,
+        "utility_mean": 0.9924,
+        "utility_per_profile": {
+          "user_l0.2": 0.9902,
+          "user_l0.6": 0.9916,
+          "user_l1.0": 0.9954
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 1.0,
+          "lrt_adaptive_full": 1.0,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 4.1261
+      },
+      {
+        "label": "SPG-B(35000)",
+        "params": {
+          "max_flips": 35000,
+          "ld_mode": 0
+        },
+        "admitted": true,
+        "utility_mean": 0.991733,
+        "utility_per_profile": {
+          "user_l0.2": 0.9898,
+          "user_l0.6": 0.9907,
+          "user_l1.0": 0.9947
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.99,
+          "lrt_adaptive_full": 0.99,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 4.3109
+      },
+      {
+        "label": "SPG-B(65000)",
+        "params": {
+          "max_flips": 65000,
+          "ld_mode": 0
+        },
+        "admitted": true,
+        "utility_mean": 0.990633,
+        "utility_per_profile": {
+          "user_l0.2": 0.9878,
+          "user_l0.6": 0.9903,
+          "user_l1.0": 0.9938
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.98,
+          "lrt_adaptive_full": 0.98,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 4.182
+      }
+    ],
+    "spg_ld": [
+      {
+        "label": "SPG-LD(1000)",
+        "params": {
+          "max_flips": 1000,
+          "ld_mode": 1
+        },
+        "admitted": true,
+        "utility_mean": 0.998833,
+        "utility_per_profile": {
+          "user_l0.2": 0.9991,
+          "user_l0.6": 0.9981,
+          "user_l1.0": 0.9993
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_adaptive_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 1.0,
+          "lrt_adaptive_full": 1.0,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 3.2026
+      },
+      {
+        "label": "SPG-LD(3000)",
+        "params": {
+          "max_flips": 3000,
+          "ld_mode": 1
+        },
+        "admitted": true,
+        "utility_mean": 0.996867,
+        "utility_per_profile": {
+          "user_l0.2": 0.9967,
+          "user_l0.6": 0.9957,
+          "user_l1.0": 0.9982
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_adaptive_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 1.0,
+          "lrt_adaptive_full": 1.0,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 3.5686
+      },
+      {
+        "label": "SPG-LD(8000)",
+        "params": {
+          "max_flips": 8000,
+          "ld_mode": 1
+        },
+        "admitted": true,
+        "utility_mean": 0.992133,
+        "utility_per_profile": {
+          "user_l0.2": 0.9914,
+          "user_l0.6": 0.9906,
+          "user_l1.0": 0.9944
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 1.0,
+          "lrt_adaptive_full": 1.0,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 4.3952
+      },
+      {
+        "label": "SPG-LD(18000)",
+        "params": {
+          "max_flips": 18000,
+          "ld_mode": 1
+        },
+        "admitted": true,
+        "utility_mean": 0.990867,
+        "utility_per_profile": {
+          "user_l0.2": 0.989,
+          "user_l0.6": 0.9902,
+          "user_l1.0": 0.9934
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 1.0,
+          "lrt_adaptive_full": 1.0,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 4.869
+      },
+      {
+        "label": "SPG-LD(35000)",
+        "params": {
+          "max_flips": 35000,
+          "ld_mode": 1
+        },
+        "admitted": true,
+        "utility_mean": 0.9905,
+        "utility_per_profile": {
+          "user_l0.2": 0.9889,
+          "user_l0.6": 0.9893,
+          "user_l1.0": 0.9933
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 1.0,
+          "lrt_adaptive_full": 1.0,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 4.1007
+      },
+      {
+        "label": "SPG-LD(65000)",
+        "params": {
+          "max_flips": 65000,
+          "ld_mode": 1
+        },
+        "admitted": true,
+        "utility_mean": 0.986467,
+        "utility_per_profile": {
+          "user_l0.2": 0.9834,
+          "user_l0.6": 0.986,
+          "user_l1.0": 0.99
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_exposed_strict": 1.0,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.9,
+          "lrt_adaptive_full": 0.9,
+          "lrt_sequential_rare": 1.0
+        },
+        "elapsed_seconds": 4.7888
+      }
+    ],
+    "reference_sweep": [
+      {
+        "label": "RefExposure(share=0.002)",
+        "params": {
+          "flip_budget_share": 0.002
+        },
+        "admitted": true,
+        "utility_mean": 0.997567,
+        "utility_per_profile": {
+          "user_l0.2": 0.9972,
+          "user_l0.6": 0.9973,
+          "user_l1.0": 0.9982
+        },
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.95,
+        "worst_exposed_strict": 0.88,
+        "worst_attack": "lrt_fixed_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 1.0,
+          "lrt_adaptive_full": 1.0,
+          "lrt_sequential_rare": 0.0
+        },
+        "elapsed_seconds": 10.0434
+      },
+      {
+        "label": "RefExposure(share=0.006)",
+        "params": {
+          "flip_budget_share": 0.006
+        },
+        "admitted": true,
+        "utility_mean": 0.993067,
+        "utility_per_profile": {
+          "user_l0.2": 0.9905,
+          "user_l0.6": 0.9928,
+          "user_l1.0": 0.9959
+        },
+        "worst_tpr_at_5fpr": 0.69,
+        "worst_advantage": 0.64,
+        "worst_exposed_strict": 0.58,
+        "worst_attack": "lrt_fixed_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.69,
+          "lrt_adaptive_full": 0.69,
+          "lrt_sequential_rare": 0.0
+        },
+        "elapsed_seconds": 10.1635
+      },
+      {
+        "label": "RefExposure(share=0.015)",
+        "params": {
+          "flip_budget_share": 0.015
+        },
+        "admitted": true,
+        "utility_mean": 0.982633,
+        "utility_per_profile": {
+          "user_l0.2": 0.9772,
+          "user_l0.6": 0.9827,
+          "user_l1.0": 0.988
+        },
+        "worst_tpr_at_5fpr": 0.48,
+        "worst_advantage": 0.43,
+        "worst_exposed_strict": 0.23,
+        "worst_attack": "lrt_fixed_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.48,
+          "lrt_adaptive_full": 0.48,
+          "lrt_sequential_rare": 0.0
+        },
+        "elapsed_seconds": 9.3742
+      },
+      {
+        "label": "RefExposure(share=0.030)",
+        "params": {
+          "flip_budget_share": 0.03
+        },
+        "admitted": true,
+        "utility_mean": 0.9673,
+        "utility_per_profile": {
+          "user_l0.2": 0.961,
+          "user_l0.6": 0.9653,
+          "user_l1.0": 0.9756
+        },
+        "worst_tpr_at_5fpr": 0.23,
+        "worst_advantage": 0.18,
+        "worst_exposed_strict": 0.17,
+        "worst_attack": "lrt_fixed_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.23,
+          "lrt_adaptive_full": 0.23,
+          "lrt_sequential_rare": 0.0
+        },
+        "elapsed_seconds": 9.0438
+      },
+      {
+        "label": "RefExposure(share=0.060)",
+        "params": {
+          "flip_budget_share": 0.06
+        },
+        "admitted": true,
+        "utility_mean": 0.937433,
+        "utility_per_profile": {
+          "user_l0.2": 0.9275,
+          "user_l0.6": 0.9359,
+          "user_l1.0": 0.9489
+        },
+        "worst_tpr_at_5fpr": 0.11,
+        "worst_advantage": 0.093333,
+        "worst_exposed_strict": 0.11,
+        "worst_attack": "lrt_adaptive_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.11,
+          "lrt_adaptive_full": 0.11,
+          "lrt_sequential_rare": 0.0
+        },
+        "elapsed_seconds": 9.3304
+      },
+      {
+        "label": "RefExposure(share=0.100)",
+        "params": {
+          "flip_budget_share": 0.1
+        },
+        "admitted": true,
+        "utility_mean": 0.897433,
+        "utility_per_profile": {
+          "user_l0.2": 0.8814,
+          "user_l0.6": 0.8939,
+          "user_l1.0": 0.917
+        },
+        "worst_tpr_at_5fpr": 0.11,
+        "worst_advantage": 0.06,
+        "worst_exposed_strict": 0.07,
+        "worst_attack": "lrt_fixed_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.11,
+          "lrt_adaptive_full": 0.11,
+          "lrt_sequential_rare": 0.0
+        },
+        "elapsed_seconds": 10.0253
+      }
+    ]
+  },
+  "search_baselines_b10": {
+    "tau_99": {
+      "target_utility": 0.99,
+      "budget": 10,
+      "random_search_best": {
+        "label": "RandomSearch(B=10)",
+        "params": {
+          "flip_budget_share": 0.0032050179566820713,
+          "c1_weight": 3.6227831511188144,
+          "c2_weight": 1.9959617995664765,
+          "ref_penalty_lambda": 0.8133537725794994,
+          "ld_coflip_vote": 0.736575571304851,
+          "online_pos_leak_cap": 493.7425273689409,
+          "online_aaf_cap": 0.058452353786655455
+        },
+        "admitted": true,
+        "utility_mean": 0.995867,
+        "utility_per_profile": {
+          "user_l0.2": 0.9947,
+          "user_l0.6": 0.996,
+          "user_l1.0": 0.9969
+        },
+        "worst_tpr_at_5fpr": 0.97,
+        "worst_advantage": 0.92,
+        "worst_exposed_strict": 0.74,
+        "worst_attack": "lrt_fixed_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.97,
+          "lrt_adaptive_full": 0.97,
+          "lrt_sequential_rare": 0.0
+        },
+        "elapsed_seconds": 8.1398
+      },
+      "tpe_best": {
+        "label": "TPE(B=10)",
+        "params": {
+          "flip_budget_share": 0.002881305738540697,
+          "c1_weight": 1.652320209472957,
+          "c2_weight": 2.220635347029861,
+          "ref_penalty_lambda": 1.057269208277879,
+          "ld_coflip_vote": 0.7960498544003523,
+          "online_pos_leak_cap": 131.72863093289305,
+          "online_aaf_cap": 0.05147119157222322
+        },
+        "admitted": true,
+        "utility_mean": 0.996533,
+        "utility_per_profile": {
+          "user_l0.2": 0.9958,
+          "user_l0.6": 0.9961,
+          "user_l1.0": 0.9977
+        },
+        "worst_tpr_at_5fpr": 0.84,
+        "worst_advantage": 0.79,
+        "worst_exposed_strict": 0.72,
+        "worst_attack": "lrt_fixed_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.84,
+          "lrt_adaptive_full": 0.84,
+          "lrt_sequential_rare": 0.0
+        },
+        "elapsed_seconds": 7.2872
+      }
+    },
+    "tau_95": {
+      "target_utility": 0.95,
+      "budget": 10,
+      "random_search_best": {
+        "label": "RandomSearch(B=10)",
+        "params": {
+          "flip_budget_share": 0.03393445820003011,
+          "c1_weight": 0.8270815060871349,
+          "c2_weight": 0.4694273520531784,
+          "ref_penalty_lambda": 0.7373895773010303,
+          "ld_coflip_vote": 0.8882420577192939,
+          "online_pos_leak_cap": 152.38924734194467,
+          "online_aaf_cap": 0.05510455682748094
+        },
+        "admitted": true,
+        "utility_mean": 0.959133,
+        "utility_per_profile": {
+          "user_l0.2": 0.9503,
+          "user_l0.6": 0.9569,
+          "user_l1.0": 0.9702
+        },
+        "worst_tpr_at_5fpr": 0.18,
+        "worst_advantage": 0.13,
+        "worst_exposed_strict": 0.09,
+        "worst_attack": "lrt_fixed_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.18,
+          "lrt_adaptive_full": 0.18,
+          "lrt_sequential_rare": 0.0
+        },
+        "elapsed_seconds": 8.3604
+      },
+      "tpe_best": {
+        "label": "TPE(B=10)",
+        "params": {
+          "flip_budget_share": 0.017792354784214082,
+          "c1_weight": 3.3876556159929274,
+          "c2_weight": 0.9130878141399348,
+          "ref_penalty_lambda": 1.0737266416029143,
+          "ld_coflip_vote": 1.041331623648298,
+          "online_pos_leak_cap": 406.2797689076939,
+          "online_aaf_cap": 0.03507734819441898
+        },
+        "admitted": true,
+        "utility_mean": 0.976367,
+        "utility_per_profile": {
+          "user_l0.2": 0.9704,
+          "user_l0.6": 0.9753,
+          "user_l1.0": 0.9834
+        },
+        "worst_tpr_at_5fpr": 0.21,
+        "worst_advantage": 0.16,
+        "worst_exposed_strict": 0.15,
+        "worst_attack": "lrt_fixed_full",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.21,
+          "lrt_adaptive_full": 0.21,
+          "lrt_sequential_rare": 0.0
+        },
+        "elapsed_seconds": 7.1718
+      }
+    }
+  },
+  "plot_path": "artifacts\\pilot\\privacy_utility_curve.png"
+}

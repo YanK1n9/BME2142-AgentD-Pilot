@@ -1,0 +1,95 @@
+{
+  "schema": "agentd-evaluation-protocol/1",
+  "version": "1.0.0",
+  "frozen_utc": "2026-12-09T10:54:53Z",
+  "master_seed": 20261209,
+  "tracks": {
+    "track1_main": "Beacon2023 (Venkatesaramani & Wan et al. 2023, Zenodo 7510802, 1,338,843 chr10 SNVs)",
+    "track2_extended": "Beacon2025 (ciceklab 2025, native N=40 CEU 4,029,840 SNVs, reported separately)"
+  },
+  "donor_discipline": {
+    "zenodo_total_matched_1000g": 800,
+    "excluded_gamemodel_reserved_177_overlap": 63,
+    "excluded_gamemodel_e70_test_926_overlap": 297,
+    "clean_in_pop_available": 219,
+    "clean_not_in_pop_available": 220,
+    "sub_beacon_sizes": {
+      "members": 100,
+      "def_ref": 49,
+      "atk_ref": 60
+    },
+    "tune_split_file": "configs/tune_split_v1.json",
+    "tune_split_sha256": {
+      "members": "c0d8d6b3d9b2ea0c0601fb8b09733a46ad5868fae5d07af7d9bd14abae6ea339",
+      "def_ref": "42353a6dea01559c73999fc2e9d160576adf9f75f65c74634c75a7670d89a32d",
+      "atk_ref": "871e5705a69441f5530bb48f49275eee2786e2811126b2e12c0b77abced55efe"
+    },
+    "heldout_split_file": "configs/heldout_split_v1.json",
+    "heldout_split_sha256": {
+      "members": "163efd269267338549e2dcd9266e0fb3d7f2fbc2cddffcb41d434e2b4e3eaa40",
+      "def_ref": "b4ef23411f9c12c9db79bbe2eb9bfc70fc552686e744bd5d70fc5e4a96d12b79",
+      "atk_ref": "65674ec2dac9614cf728e2d1a8ae83b6bf9635bca486e98891130502e1cf66a2"
+    }
+  },
+  "utility": {
+    "definition": "Mean share of S4 benign stream queries answered truthfully (flip and refuse both count as non-truthful)",
+    "s4_profiles": [
+      "user_l0.2",
+      "user_l0.6",
+      "user_l1.0"
+    ],
+    "sessions_per_profile": 10,
+    "queries_per_session": 1000,
+    "total_benign_queries": 30000,
+    "target_thresholds": [
+      0.99,
+      0.95
+    ],
+    "pilot_curve_range": [
+      0.9,
+      0.999
+    ]
+  },
+  "attacks": {
+    "lrt_delta": 1e-06,
+    "adaptive_k_percentile": 5.0,
+    "fixed_lrt_threshold_n100": -100.0,
+    "sequential_query_budget": 2000,
+    "adjustment_interval_k": 250,
+    "round0_design_attacks": [
+      "lrt_fixed_full",
+      "lrt_adaptive_full",
+      "lrt_sequential_rare"
+    ],
+    "round1_adversarial_addition": [
+      "correl_ld_visible"
+    ],
+    "heldout_blind_attacks": [
+      "sybil_multisession_split",
+      "posterior_refusal_ld_hybrid"
+    ]
+  },
+  "privacy_metrics": {
+    "primary_risk": "worst-case tpr_at_5fpr across active tuning attacks (with atk_ref n=60 -> exact 3/60 = 5.0% FPR cutoff)",
+    "secondary_risk": "worst-case membership_advantage (TPR - FPR at attack threshold and empirical KS sup)",
+    "coverage_metric": "worst-case exposed_strict_rate = 1 - privacy_strict"
+  },
+  "sandbox_and_budget": {
+    "isolation": "AST static whitelist + python -I isolated subprocess + wall-clock/memory watchdog",
+    "timeout_seconds": 45.0,
+    "max_memory_mb": 3072,
+    "pilot_eval_budget": 10,
+    "pilot_seeds": [
+      0
+    ],
+    "formal_eval_budget": 20,
+    "formal_seeds": [
+      0,
+      1,
+      2
+    ],
+    "rejected_candidates_count_against_budget": true,
+    "primary_model": "deepseek-flash",
+    "cross_model_extension": "qwen-plus"
+  }
+}

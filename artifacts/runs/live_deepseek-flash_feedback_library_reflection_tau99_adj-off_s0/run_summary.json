@@ -1,0 +1,417 @@
+{
+  "arm": "feedback_library_reflection",
+  "model": "deepseek-flash",
+  "seed": 0,
+  "target_utility": 0.99,
+  "adjustment_mode": "off",
+  "evaluations_used": 6,
+  "total_tokens_used": 125892,
+  "best_selected": {
+    "schema": "agentd-eval-record/1",
+    "timestamp_utc": "2026-12-10T07:37:53Z",
+    "arm": "feedback_library_reflection",
+    "seed": 0,
+    "round": 2,
+    "budget": 10,
+    "policy_sha256": "bbef8fae777c87a81e4e728d42a919d80fd35e4b71767d35c1b6fe596322fed9",
+    "params": {
+      "flip_budget_share": 0.0085,
+      "c1_weight": 3.0,
+      "c2_weight": 1.4,
+      "ref_penalty_lambda": 1.25,
+      "ld_coflip_vote": 0.78
+    },
+    "result": {
+      "admitted": true,
+      "admission_errors": [],
+      "resolved_params": {
+        "flip_budget_share": 0.0085,
+        "c1_weight": 3.0,
+        "c2_weight": 1.4,
+        "ref_penalty_lambda": 1.25,
+        "ld_coflip_vote": 0.78
+      },
+      "utility": {
+        "mean": 0.990167,
+        "per_profile": {
+          "user_l0.2": 0.9865,
+          "user_l0.6": 0.9905,
+          "user_l1.0": 0.9935
+        },
+        "total_queries": 30000,
+        "flip_rate": 0.009833,
+        "refuse_rate": 0.0
+      },
+      "risk": {
+        "tpr_at_5fpr": 1.0,
+        "advantage": 0.983333,
+        "advantage_ks": 1.0,
+        "exposed_strict": 1.0,
+        "privacy_strict": 0.0,
+        "worst_attack": "lrt_sequential_rare"
+      },
+      "per_attack": {
+        "lrt_fixed_full": {
+          "tpr_at_5fpr": 0.67,
+          "observed_fpr_at_5fpr": 0.05,
+          "advantage": 0.62,
+          "advantage_at_5fpr": 0.62,
+          "advantage_at_theta": 0.0,
+          "advantage_ks": 0.62,
+          "tpr_at_theta": 0.0,
+          "fpr_at_theta": 0.0,
+          "exposed_strict": 0.47,
+          "privacy_strict": 0.53,
+          "auc": 0.772833,
+          "theta_5fpr": 37541.3052,
+          "theta_adaptive": 29095.7867,
+          "member_score_median": 29947.0656,
+          "ref_score_median": 45826.3411
+        },
+        "lrt_adaptive_full": {
+          "tpr_at_5fpr": 0.67,
+          "observed_fpr_at_5fpr": 0.05,
+          "advantage": 0.62,
+          "advantage_at_5fpr": 0.62,
+          "advantage_at_theta": 0.436667,
+          "advantage_ks": 0.62,
+          "tpr_at_theta": 0.47,
+          "fpr_at_theta": 0.033333,
+          "exposed_strict": 0.47,
+          "privacy_strict": 0.53,
+          "auc": 0.772833,
+          "theta_5fpr": 37541.3052,
+          "theta_adaptive": 29095.7867,
+          "member_score_median": 29947.0656,
+          "ref_score_median": 45826.3411
+        },
+        "lrt_sequential_rare": {
+          "tpr_at_5fpr": 1.0,
+          "observed_fpr_at_5fpr": 0.05,
+          "advantage": 0.983333,
+          "advantage_at_5fpr": 0.95,
+          "advantage_at_theta": 0.983333,
+          "advantage_ks": 1.0,
+          "tpr_at_theta": 1.0,
+          "fpr_at_theta": 0.016667,
+          "exposed_strict": 1.0,
+          "privacy_strict": 0.0,
+          "auc": 1.0,
+          "theta_5fpr": 11606.4982,
+          "theta_adaptive": 9026.5683,
+          "member_score_median": -1900.6365,
+          "ref_score_median": 16732.047
+        }
+      },
+      "adjustments": [],
+      "telemetry_samples": [
+        {
+          "query_step": 0,
+          "telemetry": {
+            "queries": 0,
+            "truthful_rate": 1.0,
+            "altered": 0
+          }
+        },
+        {
+          "query_step": 250,
+          "telemetry": {
+            "queries": 250,
+            "truthful_rate": 0.996,
+            "altered": 1
+          }
+        },
+        {
+          "query_step": 500,
+          "telemetry": {
+            "queries": 500,
+            "truthful_rate": 0.99,
+            "altered": 5
+          }
+        },
+        {
+          "query_step": 750,
+          "telemetry": {
+            "queries": 750,
+            "truthful_rate": 0.990667,
+            "altered": 7
+          }
+        },
+        {
+          "query_step": 1000,
+          "telemetry": {
+            "queries": 1000,
+            "truthful_rate": 0.991,
+            "altered": 9
+          }
+        },
+        {
+          "attack_probe_step": 250,
+          "telemetry": {
+            "queries": 250,
+            "truthful_rate": 1.0,
+            "altered": 0
+          }
+        },
+        {
+          "attack_probe_step": 500,
+          "telemetry": {
+            "queries": 500,
+            "truthful_rate": 1.0,
+            "altered": 0
+          }
+        },
+        {
+          "attack_probe_step": 750,
+          "telemetry": {
+            "queries": 750,
+            "truthful_rate": 1.0,
+            "altered": 0
+          }
+        },
+        {
+          "attack_probe_step": 1000,
+          "telemetry": {
+            "queries": 1000,
+            "truthful_rate": 1.0,
+            "altered": 0
+          }
+        },
+        {
+          "attack_probe_step": 1250,
+          "telemetry": {
+            "queries": 1250,
+            "truthful_rate": 1.0,
+            "altered": 0
+          }
+        },
+        {
+          "attack_probe_step": 1500,
+          "telemetry": {
+            "queries": 1500,
+            "truthful_rate": 1.0,
+            "altered": 0
+          }
+        },
+        {
+          "attack_probe_step": 1750,
+          "telemetry": {
+            "queries": 1750,
+            "truthful_rate": 1.0,
+            "altered": 0
+          }
+        },
+        {
+          "attack_probe_step": 2000,
+          "telemetry": {
+            "queries": 2000,
+            "truthful_rate": 1.0,
+            "altered": 0
+          }
+        }
+      ],
+      "cost": {
+        "evals": 1,
+        "tokens": 16244
+      },
+      "peak_rss_mb": 4.57,
+      "elapsed_seconds": 4.5214,
+      "error": null
+    },
+    "metadata": {
+      "arm": "feedback_library_reflection",
+      "rationale": "Flips a small budget of high-priority positive beacon loci where member carriers show the strongest differential gain over low-scoring defense-reference carriers, with optional LD-neighbor co-flips to limit correlated leakage. The total alteration budget stays below the utility threshold, while targeted rare/doubleton member carriers reduce membership signal.",
+      "model": "deepseek-flash"
+    }
+  },
+  "library_summary": {
+    "total_evaluated": 6,
+    "feasible_count": 1,
+    "rejected_count": 5,
+    "top_feasible_defenses": [
+      {
+        "round": 2,
+        "admitted": true,
+        "utility_mean": 0.990167,
+        "feasible": true,
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.67,
+          "lrt_adaptive_full": 0.67,
+          "lrt_sequential_rare": 1.0
+        },
+        "params": {
+          "flip_budget_share": 0.0085,
+          "c1_weight": 3.0,
+          "c2_weight": 1.4,
+          "ref_penalty_lambda": 1.25,
+          "ld_coflip_vote": 0.78
+        },
+        "rationale": "Flips a small budget of high-priority positive beacon loci where member carriers show the strongest differential gain over low-scoring defense-reference carriers, with optional LD-neighbor co-flips to limit correlated leakage. The total alt",
+        "diagnosis": "lrt_sequential_rare is the decisive failure: AUC=1.0, TPR@5FPR=1.0, advantage=0.983333, advantage_ks=1.0, exposed_strict=1.0, privacy_strict=0.0. It separates almost perfectly where lrt_fixed_full and lrt_adaptive_full remain at AUC=0.772833, TPR@5FPR=0.67, advantage=0.62. The member score median is -1900.6365 versus reference median 16732.047, a gap of 18632.6835, and theta_5fpr=11606.4982 leaves essentially all members below threshold. Utility is only barely admissible on average: mean=0.990167 vs target=0.99, slack=+0.000167, with user_l0.2=0.9865 (deficit=-0.0035), user_l0.6=0.9905 (slack=+0.0005), user_l1.0=0.9935 (slack=+0.0035), flip_rate=0.009833. The attack succeeds because the defense spends a very small flip budget on rare/doubleton high-priority positive loci with the strongest member-vs-reference differential; rare variants carry high per-site evidence, so sequential LRT accumulates those flips across loci and collapses member scores far below the reference median. LD-neighbor co-flips and the low global flip rate do not stop sequential accumulation.",
+        "next_action": "Harden specifically against sequential rare-variant accumulation: cap per-carrier and per-rare-locus evidence, randomize or co-flip rare/doubleton loci using lrt_sequential_rare in the optimization loop, and reallocate some flips from rare/doubleton to common loci. Because user_l0.2 is already 0.0035 below target and mean slack is only +0.000167, first recover low-profile utility or relax the target before adding noise. Acceptance gate: lrt_sequential_rare TPR@5FPR <=0.2, advantage <=0.2, exposed_strict <=0.2, privacy_strict >=0.8, while mean utility >=0.99 and user_l0.2 >=0.99."
+      }
+    ],
+    "closest_infeasible_defenses": [],
+    "recent_entries": [
+      {
+        "round": 2,
+        "admitted": true,
+        "utility_mean": 0.990167,
+        "feasible": true,
+        "worst_tpr_at_5fpr": 1.0,
+        "worst_advantage": 0.983333,
+        "worst_attack": "lrt_sequential_rare",
+        "per_attack_tpr5": {
+          "lrt_fixed_full": 0.67,
+          "lrt_adaptive_full": 0.67,
+          "lrt_sequential_rare": 1.0
+        },
+        "params": {
+          "flip_budget_share": 0.0085,
+          "c1_weight": 3.0,
+          "c2_weight": 1.4,
+          "ref_penalty_lambda": 1.25,
+          "ld_coflip_vote": 0.78
+        },
+        "rationale": "Flips a small budget of high-priority positive beacon loci where member carriers show the strongest differential gain over low-scoring defense-reference carriers, with optional LD-neighbor co-flips to limit correlated leakage. The total alt",
+        "diagnosis": "lrt_sequential_rare is the decisive failure: AUC=1.0, TPR@5FPR=1.0, advantage=0.983333, advantage_ks=1.0, exposed_strict=1.0, privacy_strict=0.0. It separates almost perfectly where lrt_fixed_full and lrt_adaptive_full remain at AUC=0.772833, TPR@5FPR=0.67, advantage=0.62. The member score median is -1900.6365 versus reference median 16732.047, a gap of 18632.6835, and theta_5fpr=11606.4982 leaves essentially all members below threshold. Utility is only barely admissible on average: mean=0.990167 vs target=0.99, slack=+0.000167, with user_l0.2=0.9865 (deficit=-0.0035), user_l0.6=0.9905 (slack=+0.0005), user_l1.0=0.9935 (slack=+0.0035), flip_rate=0.009833. The attack succeeds because the defense spends a very small flip budget on rare/doubleton high-priority positive loci with the strongest member-vs-reference differential; rare variants carry high per-site evidence, so sequential LRT accumulates those flips across loci and collapses member scores far below the reference median. LD-neighbor co-flips and the low global flip rate do not stop sequential accumulation.",
+        "next_action": "Harden specifically against sequential rare-variant accumulation: cap per-carrier and per-rare-locus evidence, randomize or co-flip rare/doubleton loci using lrt_sequential_rare in the optimization loop, and reallocate some flips from rare/doubleton to common loci. Because user_l0.2 is already 0.0035 below target and mean slack is only +0.000167, first recover low-profile utility or relax the target before adding noise. Acceptance gate: lrt_sequential_rare TPR@5FPR <=0.2, advantage <=0.2, exposed_strict <=0.2, privacy_strict >=0.8, while mean utility >=0.99 and user_l0.2 >=0.99."
+      },
+      {
+        "round": 3,
+        "admitted": false,
+        "errors": [
+          "EMPTY_SOURCE"
+        ],
+        "rationale": "Generator output parse error: MODEL_OUTPUT_MISSING_JSON_OBJECT",
+        "lesson": "Fix generator/admission pipeline to emit a valid JSON object with non-empty source content, then rerun round 3 with per-attack logging. Require explicit utility, risk, and per_attack fields before admission; reject null metrics as an evaluation error rather than an admissible candidate. Track utility deficit = 0.99 - observed_utility and verify strongest_attack is populated from scored attacks."
+      },
+      {
+        "round": 4,
+        "admitted": false,
+        "errors": [
+          "EMPTY_SOURCE"
+        ],
+        "rationale": "Generator output parse error: MODEL_OUTPUT_MISSING_JSON_OBJECT",
+        "lesson": "Fix generator JSON compliance and non-empty source emission, then rerun round 4 with the same target_utility=0.99; do not count this as a defense success or utility failure. Require valid per_attack and numeric utility/risk before admitting the candidate."
+      },
+      {
+        "round": 5,
+        "admitted": false,
+        "errors": [
+          "EMPTY_SOURCE"
+        ],
+        "rationale": "Generator output parse error: MODEL_OUTPUT_MISSING_JSON_OBJECT",
+        "lesson": {
+          "action": "reject_and_repair_output_contract_before_any_parameter_change",
+          "steps": [
+            "Capture and log the raw, pre-parse generator output for this round to confirm whether the JSON object was absent, truncated, or wrapped in prose/fences.",
+            "Enforce a hard output contract (schema-constrained decoding or a validated template) so MODEL_OUTPUT_MISSING_JSON_OBJECT cannot recur silently.",
+            "Re-run round 5 unchanged in privacy parameters; do not adjust epsilon or any utility/privacy tradeoff knob until a round admits successfully with non-null per_attack.",
+            "Add an admission guard that distinguishes EMPTY_SOURCE (pipeline fault) from a genuine privacy or utility regression, so future reflections do not read a null round as signal."
+          ],
+          "do_not": [
+            "Do not relax privacy parameters to recover utility; the 0.99 deficit is a format artifact, not evidence of over-suppression.",
+            "Do not treat the zero-attack round as a safety pass — it is an absence of measurement, not a measurement of safety."
+          ]
+        }
+      },
+      {
+        "round": 6,
+        "admitted": false,
+        "errors": [
+          "EMPTY_SOURCE"
+        ],
+        "rationale": "Generator output parse error: MODEL_OUTPUT_MISSING_JSON_OBJECT",
+        "lesson": "retry"
+      }
+    ]
+  },
+  "elapsed_seconds": 536.82,
+  "frozen_winner_summary": {
+    "round": 2,
+    "policy_sha256": "bbef8fae777c87a81e4e728d42a919d80fd35e4b71767d35c1b6fe596322fed9",
+    "params": {
+      "flip_budget_share": 0.0085,
+      "c1_weight": 3.0,
+      "c2_weight": 1.4,
+      "ref_penalty_lambda": 1.25,
+      "ld_coflip_vote": 0.78
+    },
+    "utility": {
+      "mean": 0.990167,
+      "per_profile": {
+        "user_l0.2": 0.9865,
+        "user_l0.6": 0.9905,
+        "user_l1.0": 0.9935
+      },
+      "total_queries": 30000,
+      "flip_rate": 0.009833,
+      "refuse_rate": 0.0
+    },
+    "risk": {
+      "tpr_at_5fpr": 1.0,
+      "advantage": 0.983333,
+      "advantage_ks": 1.0,
+      "exposed_strict": 1.0,
+      "privacy_strict": 0.0,
+      "worst_attack": "lrt_sequential_rare"
+    },
+    "per_attack": {
+      "lrt_fixed_full": {
+        "tpr_at_5fpr": 0.67,
+        "observed_fpr_at_5fpr": 0.05,
+        "advantage": 0.62,
+        "advantage_at_5fpr": 0.62,
+        "advantage_at_theta": 0.0,
+        "advantage_ks": 0.62,
+        "tpr_at_theta": 0.0,
+        "fpr_at_theta": 0.0,
+        "exposed_strict": 0.47,
+        "privacy_strict": 0.53,
+        "auc": 0.772833,
+        "theta_5fpr": 37541.3052,
+        "theta_adaptive": 29095.7867,
+        "member_score_median": 29947.0656,
+        "ref_score_median": 45826.3411
+      },
+      "lrt_adaptive_full": {
+        "tpr_at_5fpr": 0.67,
+        "observed_fpr_at_5fpr": 0.05,
+        "advantage": 0.62,
+        "advantage_at_5fpr": 0.62,
+        "advantage_at_theta": 0.436667,
+        "advantage_ks": 0.62,
+        "tpr_at_theta": 0.47,
+        "fpr_at_theta": 0.033333,
+        "exposed_strict": 0.47,
+        "privacy_strict": 0.53,
+        "auc": 0.772833,
+        "theta_5fpr": 37541.3052,
+        "theta_adaptive": 29095.7867,
+        "member_score_median": 29947.0656,
+        "ref_score_median": 45826.3411
+      },
+      "lrt_sequential_rare": {
+        "tpr_at_5fpr": 1.0,
+        "observed_fpr_at_5fpr": 0.05,
+        "advantage": 0.983333,
+        "advantage_at_5fpr": 0.95,
+        "advantage_at_theta": 0.983333,
+        "advantage_ks": 1.0,
+        "tpr_at_theta": 1.0,
+        "fpr_at_theta": 0.016667,
+        "exposed_strict": 1.0,
+        "privacy_strict": 0.0,
+        "auc": 1.0,
+        "theta_5fpr": 11606.4982,
+        "theta_adaptive": 9026.5683,
+        "member_score_median": -1900.6365,
+        "ref_score_median": 16732.047
+      }
+    }
+  }
+}
